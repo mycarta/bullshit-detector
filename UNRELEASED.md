@@ -23,25 +23,41 @@ Source files on `P:\Bullshit detector\` and `/mnt/user-data/outputs/`.
 ## New skill files (not yet written)
 
 - [x] `unsupervised_learning_critique.md` — cluster reification, centroid vs medoid, stability, dimensionality reduction as evidence. Worked example: Ahlqvist (2018). ✓
+- [x] `harking_detection.md` — HARKing detection with 5 checks (Tier 0 text screening + Tier 2/3 breakpoint resampling) ✓
 - [ ] Variable handling critique — dichotomisation of continuous predictors, median splits lose 38-60% power, inflate type I error. Test case: Royston, Altman & Sauerbrei (2006). Reasoning-only agent, no code module needed. From Thomas Speidel's test cases.
+
+## New code modules
+
+- [x] `harking.py` module — `check_breakpoint()`, `breakpoint_ci_width()`, `summarise_breakpoint()` ✓
+- [x] `tests/test_harking.py` — 15 tests for harking module ✓
+- [x] Renamed `test_breakpoint` to `check_breakpoint` to avoid pytest collection conflict ✓
 
 ## Packaging / infrastructure
 
+- [x] Added `[tool.pytest.ini_options]` with `testpaths = ["tests"]` to pyproject.toml ✓
 - [ ] Fix license field in `pyproject.toml` — switch from deprecated TOML table format to SPDX string. Deadline: Feb 2027. setuptools warns but builds fine for now.
 - [ ] PyPI old account recovery — transfer `bullshit-detector` ownership when resolved. Ticket: https://github.com/pypi/support/issues/
 
 ## Example scripts
 
+- [x] `examples/harking_tutorial.py` — worked example with GDP-happiness satiation claim ✓
 - [ ] Anscombe's quartet demo — run `influence_plot()` (flags the outlier in Set III), `distance_correlation_test()` (catches nonlinearity in Set II). Fun example script or blog post material.
+
+## Data
+
+- [x] Added `data/` directory with `happiness_merged_2017_kaggle.csv` and README ✓
 
 ## OVERVIEW.md update
 
+- [x] Updated `OVERVIEW.md` — added HARKing to decision tree and tier table ✓
 - [ ] Add Fermi sanity check between Tier 0 paper screening and Tier 1 p-value recomputation in decision tree (noted in Session_Handoff_10, not yet applied to repo copy)
 - [ ] Add SHAP audit branch under Tier 3 in decision tree
 
 ## README updates
 
 - [x] Add SHAP/XAI mention to capabilities list after skill file edit lands ✓
+- [x] Updated `README.md` — added HARKing to tier table ✓
+- [x] Updated `arithmetic_consistency.md` — added HARKing cross-reference ✓
 - [ ] Curated expert list as skill file training data — Map domain experts to failure modes (Kalkomey → multiple comparisons, Harrell → CI misinterpretation, Gelman → forking paths, Simmons & Simonsohn → p-hacking/researcher degrees of freedom, Bergstrom & West → taxonomy of BS, Barnes → attribute redundancy). Use their published critiques to enrich skill files. Thomas Speidel suggestion. Target: v0.3.0.
 
 ---
