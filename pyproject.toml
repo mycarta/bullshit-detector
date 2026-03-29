@@ -57,3 +57,6 @@ Issues = "https://github.com/mycarta/bullshit-detector/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

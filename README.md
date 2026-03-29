@@ -11,8 +11,10 @@ A Python toolkit for systematically screening research papers for statistical re
 | Tier | What it checks | What you need | Time |
 |------|---------------|---------------|------|
 | **0 — Paper screening** | Journal legitimacy, retractions, author credentials, ML explainability screening | DOI, journal name | Minutes |
+| **0 — HARKing screening** | Hypothesis framing, breakpoint claims (text) | Paper text | Minutes |
 | **1 — Arithmetic** | p-value consistency, GRIM/GRIMMER tests | Reported statistics | Minutes |
 | **2 — Plausibility** | Spurious correlations, critical r, confidence intervals, cluster reification (unsupervised learning audit) | Summary stats (r, n, k) | Minutes |
+| **2/3 — HARKing breakpoint** | Breakpoint stability (bootstrap CI, Davies test) | Raw/digitized data | Minutes–Hours |
 | **3 — Data analysis** | Outlier leverage, distance correlation, reproducibility, SHAP/XAI model interpretation audit | Raw/digitized data | Hours |
 
 ## Installation

@@ -18,6 +18,12 @@ Does the headline claim survive back-of-envelope reasoning?
 ├─ Uncertainty bounds: physically motivated or cosmetic?
 │  Fail any check → flag before proceeding to statistics
 │
+Does the paper show signs of HARKing (post-hoc hypothesising)?
+├─ All hypotheses confirmed, zero nulls? → skills/harking_detection.md
+├─ Breakpoint/threshold claim without stability analysis?
+│  ├─ Text screening (Tier 0) ──→ skills/harking_detection.md (Checks 1–4)
+│  └─ Raw data available (Tier 2/3) → harking.check_breakpoint()
+│
 │  If paper passes Tier 0, proceed to statistics:
 │
 Does the paper report test statistics (t, F, r, χ², z)?
@@ -77,6 +83,8 @@ Do you have access to the actual data (or can extract from figures)?
 |------|---------------|--------|--------|
 | 0 | DOI, journal name, author name | paper_screening | Minutes |
 | 0 | Headline claim, key numbers | fermi_sanity (skill file) | Minutes |
+| 0 | Paper text, hypothesis framing | harking_detection (skill file) | Minutes |
+| 2/3 | Breakpoint claim + raw data | harking (check_breakpoint) | Minutes–Hours |
 | 1 | Reported statistics from paper text | p_checker, grimmer | Minutes |
 | 2 | Reported summary stats (r, n, k) | spurious | Minutes |
 | 2 | Claimed effect size + sample size | power | Minutes |

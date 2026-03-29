@@ -22,6 +22,12 @@ any of these p-hacks might have been applied. Taxonomy from Reis & Friese (2022)
 Key context: p > 0.05 does not mean "no effect" and p < 0.05 does not mean
 "real effect" (Amrhein et al. 2017, "The earth is flat (p > 0.05)").
 
+**Note:** HARKing (hypothesising after results are known) is a distinct but
+related problem — a post-hoc hypothesis dressed as an a priori prediction
+will produce perfectly valid test statistics. Now covered in
+`harking_detection.md` (text screening, Checks 1–4) and
+`harking.check_breakpoint()` (breakpoint stability testing, Tier 2/3).
+
 ## Prosecutor's fallacy (transposed conditional)
 
 The most fundamental p-value misinterpretation. Confuses:
