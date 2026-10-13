@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.3.0] — 2026-03-29
+
+### Added
+- `harking` module — breakpoint stability checks for HARKing detection: `check_breakpoint`, `breakpoint_ci_width`, `summarise_breakpoint`.
+- `skills/harking_detection.md` — Tier 0 text screening plus Tier 2/3 breakpoint stability (bootstrap CI, Davies test).
+- HARKing tutorial: `skills/04_harking_tutorial.ipynb` and `examples/harking_tutorial.py` (GDP–happiness worked example).
+- `data/` directory for datasets used by examples and tutorials.
+- `tests/test_harking.py` (15 tests).
+- HARKing entries added to the `OVERVIEW.md` decision tree and tier table, the README tier table, and a cross-reference in `arithmetic_consistency.md`.
+
+### Changed
+- `skills/power_analysis.md` — post-hoc power warning strengthened: assess design adequacy from design-stage assumptions, not the observed effect size.
+
+---
+
 ## [0.2.2] — 2026-03-09
 
 ### Changed
