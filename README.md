@@ -77,7 +77,7 @@ This project stands on the shoulders of:
 
 ## Paper audits
 
-The `audits/` directory contains worked examples of the full framework applied to real papers with known statistical issues:
+The `audits/` directory contains worked examples of the full framework applied to real papers, with verdicts ranging from PASS to REJECT:
 
 - **Carney, Cuddy & Yap (2010)** — Power posing. Underpowered, multiple uncorrected outcomes, implausible effect sizes. Verdict: REVIEW.
 - **Wansink et al. (2014–2016)** — Pizza buffet papers. Impossible descriptive statistics caught by GRIMMER. Verdict: REJECT.
