@@ -1,0 +1,13 @@
+# Worked Audits
+
+End-to-end applications of `bullshit-detector` checks to published papers. Each report documents the paper's claims, the checks applied, the computed statistics, and a verdict. The skill files say *how to check*; these show *the checks applied in full*.
+
+| Audit | Paper | Verdict |
+|-------|-------|---------|
+| [`audit_roth_2013_eagle_ford.md`](audit_roth_2013_eagle_ford.md) | Roth (2013), *American Oil & Gas Reporter* — Eagle Ford multivariate analytics | **Passes.** n=44, 5 predictors; reported r = 0.509 and 0.623 both clear r_crit = 0.297; P_spurious negligible; honest reporting of moderate correlations, ambiguity, and diminishing returns. What rigorous multivariate geoscience looks like. |
+| [`audit_liu_2023_xihu_sag.md`](audit_liu_2023_xihu_sag.md) | Liu et al. (2023), *Interpretation* — seismic attribute fusion, Xihu Sag | **Fails on five independent checks.** 13 attributes on n=6 wells: r_crit = 0.811, P_spurious = 0.49–0.95; circular virtual-well workflow; predictive and generalized claims from descriptive evidence. Computations reproducible via [`audit_liu_2023_computations.py`](audit_liu_2023_computations.py). |
+| [`audit_carney_2010_power_posing.md`](audit_carney_2010_power_posing.md) | Carney, Cuddy & Yap (2010), *Psychological Science* — power posing | **Fails.** Underpowered on testosterone (0.65) and risk-taking (0.53) outcomes at n=21/group. Ground truth: lead author disavowed findings (2016); failed replication (Ranehill et al. 2015, N=200). |
+| [`audit_orbita_2018_pci_angina.md`](audit_orbita_2018_pci_angina.md) | Al-Lamee et al. (2018), *The Lancet* — ORBITA trial | **Caution — interpret with nuance.** Adequately powered for its design target (0.81 at SD=75 s); CI crosses zero but includes clinically meaningful benefit (up to 42 s); objective stress-echo endpoint significant (p=0.001). The audit targets the widespread "PCI doesn't work" misreading, not the trial. Includes a documented correction (March 2026): the original audit used observed effect size for power — the post-hoc power fallacy — and was fixed after a reader caught it. |
+| [`audit_wansink_pizza_grimmer.md`](audit_wansink_pizza_grimmer.md) | Wansink pizza papers (2014–2016), four journals — all retracted | **Fails GRIM/GRIMMER.** 2 GRIM failures and 2 GRIMMER failures on reported descriptive statistics; 3/3 control validations pass. Impossible means and SDs detectable from the published tables alone. |
+
+The verdicts run in both directions — pass, fail, and nuance — and one audit carries a public correction of the auditor's own error. The framework screens claims, it doesn't hunt villains, and it applies to its own output.

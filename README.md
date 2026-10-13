@@ -82,6 +82,10 @@ The `audits/` directory contains worked examples of the full framework applied t
 - **Carney, Cuddy & Yap (2010)** — Power posing. Underpowered, multiple uncorrected outcomes, implausible effect sizes. Verdict: REVIEW.
 - **Wansink et al. (2014–2016)** — Pizza buffet papers. Impossible descriptive statistics caught by GRIMMER. Verdict: REJECT.
 - **ORBITA / Al-Lamee et al. (2018)** — PCI for stable angina. Adequately powered for design target, but CI compatible with meaningful benefit. Widely over-interpreted as "PCI doesn't work." Verdict: CAUTION.
+- **Roth (2013)** — Eagle Ford multivariate analytics. n=44, physically motivated predictors, both reported correlations clear r_crit with margin. Honest reporting throughout. Verdict: PASS.
+- **Liu et al. (2023)** — Seismic attribute fusion, Xihu Sag. 13 attributes on n=6 wells (r_crit = 0.811, P_spurious = 0.49–0.95), circular virtual-well workflow. Verdict: REJECT.
+
+See `audits/README.md` for the full index with verdicts.
 
 ## For AI assistants
 
