@@ -99,4 +99,4 @@ The `skills/` directory contains detection heuristics and decision trees for eac
 
 ## License
 
-Apache-2.0. The optional `statcheck` dependency is GPL-3.0.
+MIT. The optional `statcheck` dependency is GPL-3.0.
